@@ -1,0 +1,227 @@
+{
+  "schema_version": "v1_run_summary",
+  "run_id": "test",
+  "round_idx": 1,
+  "initial_file": "/home/angela/MicroWave3/initial_txt/temp_initial_293.15.txt",
+  "duration_sequence_file": "/home/angela/MicroWave3/data/test/duration_sequence.json",
+  "base_temp_k": 293.15,
+  "steps": [
+    {
+      "step_idx": 0,
+      "angle_deg": 0,
+      "heat_time_s": 0.6394267984578837,
+      "task_id": "339b3d2b-1c3a-4918-bfa6-dd38cbc3e41b",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_000_deg_000_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_000_deg_000_32x32.txt",
+      "cov": 0.7293597876271852
+    },
+    {
+      "step_idx": 1,
+      "angle_deg": 15,
+      "heat_time_s": 0.025010755222666936,
+      "task_id": "90fcb887-6848-4db1-be9a-f6593c7dc9e0",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_001_deg_015_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_001_deg_015_32x32.txt",
+      "cov": 0.728171059491136
+    },
+    {
+      "step_idx": 2,
+      "angle_deg": 30,
+      "heat_time_s": 0.27502931836911926,
+      "task_id": "a394b05e-5bb2-4320-9d69-2d86bebd6fcc",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_002_deg_030_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_002_deg_030_32x32.txt",
+      "cov": 0.7183531861958081
+    },
+    {
+      "step_idx": 3,
+      "angle_deg": 45,
+      "heat_time_s": 0.22321073814882275,
+      "task_id": "5991113d-f5a8-481b-a132-39958d907645",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_003_deg_045_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_003_deg_045_32x32.txt",
+      "cov": 0.688645125218326
+    },
+    {
+      "step_idx": 4,
+      "angle_deg": 60,
+      "heat_time_s": 0.7364712141640124,
+      "task_id": "449e887d-c90e-4463-a320-9b2298e7fffe",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_004_deg_060_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_004_deg_060_32x32.txt",
+      "cov": 0.611798921847434
+    },
+    {
+      "step_idx": 5,
+      "angle_deg": 75,
+      "heat_time_s": 0.6766994874229113,
+      "task_id": "e55f7f8f-ddb9-4e03-94ac-00731801a68f",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_005_deg_075_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_005_deg_075_32x32.txt",
+      "cov": 0.6119814865618941
+    },
+    {
+      "step_idx": 6,
+      "angle_deg": 90,
+      "heat_time_s": 0.8921795677048454,
+      "task_id": "61cec20b-5342-46d1-9307-1913c9119e82",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_006_deg_090_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_006_deg_090_32x32.txt",
+      "cov": 0.5710427193587005
+    },
+    {
+      "step_idx": 7,
+      "angle_deg": 105,
+      "heat_time_s": 0.08693883262941615,
+      "task_id": "7ad83f36-30d4-45b9-9a6f-b08755219800",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_007_deg_105_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_007_deg_105_32x32.txt",
+      "cov": 0.5629462334794596
+    },
+    {
+      "step_idx": 8,
+      "angle_deg": 120,
+      "heat_time_s": 0.4219218196852704,
+      "task_id": "2c800db6-60a0-48a1-91a6-ef6d4a01f02a",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_008_deg_120_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_008_deg_120_32x32.txt",
+      "cov": 0.529416471940245
+    },
+    {
+      "step_idx": 9,
+      "angle_deg": 135,
+      "heat_time_s": 0.029797219438070344,
+      "task_id": "dd918f97-2e29-4629-9549-cbf7147b259c",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_009_deg_135_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_009_deg_135_32x32.txt",
+      "cov": 0.5282345180642045
+    },
+    {
+      "step_idx": 10,
+      "angle_deg": 150,
+      "heat_time_s": 0.21863797480360336,
+      "task_id": "11af181a-6798-4e0f-91f3-83034bd3b0fe",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_010_deg_150_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_010_deg_150_32x32.txt",
+      "cov": 0.5240176061192621
+    },
+    {
+      "step_idx": 11,
+      "angle_deg": 165,
+      "heat_time_s": 0.5053552881033624,
+      "task_id": "3124fa25-1819-47b1-a861-a7782245f61c",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_011_deg_165_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_011_deg_165_32x32.txt",
+      "cov": 0.5231547373867397
+    },
+    {
+      "step_idx": 12,
+      "angle_deg": 180,
+      "heat_time_s": 0.026535969683863625,
+      "task_id": "cb091e08-3960-4a6d-904e-3fe0b8b544ec",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_012_deg_180_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_012_deg_180_32x32.txt",
+      "cov": 0.5230361660204865
+    },
+    {
+      "step_idx": 13,
+      "angle_deg": 195,
+      "heat_time_s": 0.1988376506866485,
+      "task_id": "ef1af970-ecca-494a-8cf4-9bd86da875e2",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_013_deg_195_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_013_deg_195_32x32.txt",
+      "cov": 0.5211061657578074
+    },
+    {
+      "step_idx": 14,
+      "angle_deg": 210,
+      "heat_time_s": 0.6498844377795232,
+      "task_id": "60268924-7b68-41f1-a0f6-df09fd8c786b",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_014_deg_210_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_014_deg_210_32x32.txt",
+      "cov": 0.5206830135568569
+    },
+    {
+      "step_idx": 15,
+      "angle_deg": 225,
+      "heat_time_s": 0.5449414806032167,
+      "task_id": "b7f885cc-0e70-40a0-81f7-9e61be718b18",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_015_deg_225_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_015_deg_225_32x32.txt",
+      "cov": 0.5273133982619851
+    },
+    {
+      "step_idx": 16,
+      "angle_deg": 240,
+      "heat_time_s": 0.2204406220406967,
+      "task_id": "e70bcb8a-5fa0-405c-96e9-97e0a2396805",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_016_deg_240_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_016_deg_240_32x32.txt",
+      "cov": 0.5289746893285571
+    },
+    {
+      "step_idx": 17,
+      "angle_deg": 255,
+      "heat_time_s": 0.5892656838759087,
+      "task_id": "47bf566b-9edb-49b9-ab28-ea4b547ee2d8",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_017_deg_255_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_017_deg_255_32x32.txt",
+      "cov": 0.5329711993707963
+    },
+    {
+      "step_idx": 18,
+      "angle_deg": 270,
+      "heat_time_s": 0.8094304566778266,
+      "task_id": "637ca36b-f4de-4e4e-b474-e4e011a6ca95",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_018_deg_270_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_018_deg_270_32x32.txt",
+      "cov": 0.5244023683203815
+    },
+    {
+      "step_idx": 19,
+      "angle_deg": 285,
+      "heat_time_s": 0.006498759678061017,
+      "task_id": "2e22a820-d128-4e6c-84d7-fb2b46c4d273",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_019_deg_285_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_019_deg_285_32x32.txt",
+      "cov": 0.5239629601000045
+    },
+    {
+      "step_idx": 20,
+      "angle_deg": 300,
+      "heat_time_s": 0.8058192518328079,
+      "task_id": "d7dbac0e-51a8-43c7-8a97-6c20b1574dcc",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_020_deg_300_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_020_deg_300_32x32.txt",
+      "cov": 0.4821459215276063
+    },
+    {
+      "step_idx": 21,
+      "angle_deg": 315,
+      "heat_time_s": 0.6981393949882269,
+      "task_id": "59ddad3e-426e-4bd7-97c0-102bf38b9210",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_021_deg_315_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_021_deg_315_32x32.txt",
+      "cov": 0.4732653634568233
+    },
+    {
+      "step_idx": 22,
+      "angle_deg": 330,
+      "heat_time_s": 0.3402505165179919,
+      "task_id": "4b43426e-f37e-4b9f-ba6c-be32e2f7e786",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_022_deg_330_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_022_deg_330_32x32.txt",
+      "cov": 0.47189916827084727
+    },
+    {
+      "step_idx": 23,
+      "angle_deg": 345,
+      "heat_time_s": 0.15547949981178155,
+      "task_id": "fdaa431e-0a4b-4289-886e-5282c3f20b7d",
+      "raw_file": "/home/angela/MicroWave3/data/test/output/raw/round_001_step_023_deg_345_raw.txt",
+      "grid_file": "/home/angela/MicroWave3/data/test/output/32x32/round_001_step_023_deg_345_32x32.txt",
+      "cov": 0.47164691126843516
+    }
+  ],
+  "cov_summary_file": "/home/angela/MicroWave3/data/test/output/32x32/cov_summary.json"
+}

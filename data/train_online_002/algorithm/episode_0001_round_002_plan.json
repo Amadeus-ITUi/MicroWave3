@@ -1,0 +1,128 @@
+{
+  "schema_version": "v2_round_plan",
+  "planner": "recurrent_sac",
+  "round_idx": 2,
+  "total_heat_time_s": 7.2,
+  "steps": [
+    {
+      "step_idx": 0,
+      "angle_deg": 0,
+      "heat_time_s": 0.22140194475650787
+    },
+    {
+      "step_idx": 1,
+      "angle_deg": 15,
+      "heat_time_s": 1.3078078031539917
+    },
+    {
+      "step_idx": 2,
+      "angle_deg": 30,
+      "heat_time_s": 0.15061458945274353
+    },
+    {
+      "step_idx": 3,
+      "angle_deg": 45,
+      "heat_time_s": 0.4376280605792999
+    },
+    {
+      "step_idx": 4,
+      "angle_deg": 60,
+      "heat_time_s": 0.025700224563479424
+    },
+    {
+      "step_idx": 5,
+      "angle_deg": 75,
+      "heat_time_s": 0.3219911456108093
+    },
+    {
+      "step_idx": 6,
+      "angle_deg": 90,
+      "heat_time_s": 0.09048043936491013
+    },
+    {
+      "step_idx": 7,
+      "angle_deg": 105,
+      "heat_time_s": 0.07367955148220062
+    },
+    {
+      "step_idx": 8,
+      "angle_deg": 120,
+      "heat_time_s": 0.30881768465042114
+    },
+    {
+      "step_idx": 9,
+      "angle_deg": 135,
+      "heat_time_s": 0.05048581585288048
+    },
+    {
+      "step_idx": 10,
+      "angle_deg": 150,
+      "heat_time_s": 0.03433646261692047
+    },
+    {
+      "step_idx": 11,
+      "angle_deg": 165,
+      "heat_time_s": 0.11373955011367798
+    },
+    {
+      "step_idx": 12,
+      "angle_deg": 180,
+      "heat_time_s": 0.16170701384544373
+    },
+    {
+      "step_idx": 13,
+      "angle_deg": 195,
+      "heat_time_s": 0.1858886182308197
+    },
+    {
+      "step_idx": 14,
+      "angle_deg": 210,
+      "heat_time_s": 0.03948550298810005
+    },
+    {
+      "step_idx": 15,
+      "angle_deg": 225,
+      "heat_time_s": 0.957069993019104
+    },
+    {
+      "step_idx": 16,
+      "angle_deg": 240,
+      "heat_time_s": 0.09299828857183456
+    },
+    {
+      "step_idx": 17,
+      "angle_deg": 255,
+      "heat_time_s": 0.4277386963367462
+    },
+    {
+      "step_idx": 18,
+      "angle_deg": 270,
+      "heat_time_s": 0.40741199254989624
+    },
+    {
+      "step_idx": 19,
+      "angle_deg": 285,
+      "heat_time_s": 0.16055893898010254
+    },
+    {
+      "step_idx": 20,
+      "angle_deg": 300,
+      "heat_time_s": 0.7508316040039062
+    },
+    {
+      "step_idx": 21,
+      "angle_deg": 315,
+      "heat_time_s": 0.10339471697807312
+    },
+    {
+      "step_idx": 22,
+      "angle_deg": 330,
+      "heat_time_s": 0.11660447716712952
+    },
+    {
+      "step_idx": 23,
+      "angle_deg": 345,
+      "heat_time_s": 0.6596270203590393
+    }
+  ]
+}

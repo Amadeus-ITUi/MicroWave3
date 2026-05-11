@@ -1,0 +1,8 @@
+{
+  "schema_version": "v3_episode_summary",
+  "run_id": "train_online_001",
+  "episode_id": 1,
+  "total_rl_steps": 3,
+  "total_micro_steps": 96,
+  "created_at": "2026-03-13T00:48:49+08:00"
+}

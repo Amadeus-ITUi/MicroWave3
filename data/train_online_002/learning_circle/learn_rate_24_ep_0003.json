@@ -1,0 +1,201 @@
+{
+  "schema_version": "v3_learn_rate_24",
+  "run_id": "train_online_002",
+  "episode_id": 3,
+  "round_idx": 1,
+  "steps": [
+    {
+      "step_idx": 0,
+      "angle_deg": 0,
+      "heat_time_s": 0.1,
+      "temp_mean": 293.2707458502932,
+      "prev_temp_mean": 313.99678759530303,
+      "heating_rate_k_per_s": -207.2604174500981
+    },
+    {
+      "step_idx": 1,
+      "angle_deg": 15,
+      "heat_time_s": 0.1,
+      "temp_mean": 293.38416826466585,
+      "prev_temp_mean": 293.2707458502932,
+      "heating_rate_k_per_s": 1.1342241437262146
+    },
+    {
+      "step_idx": 2,
+      "angle_deg": 30,
+      "heat_time_s": 0.1,
+      "temp_mean": 293.4801557972945,
+      "prev_temp_mean": 293.38416826466585,
+      "heating_rate_k_per_s": 0.9598753262866921
+    },
+    {
+      "step_idx": 3,
+      "angle_deg": 45,
+      "heat_time_s": 0.1,
+      "temp_mean": 293.5769043837668,
+      "prev_temp_mean": 293.4801557972945,
+      "heating_rate_k_per_s": 0.9674858647230167
+    },
+    {
+      "step_idx": 4,
+      "angle_deg": 60,
+      "heat_time_s": 0.1,
+      "temp_mean": 293.71032839232083,
+      "prev_temp_mean": 293.5769043837668,
+      "heating_rate_k_per_s": 1.3342400855401593
+    },
+    {
+      "step_idx": 5,
+      "angle_deg": 75,
+      "heat_time_s": 0.1,
+      "temp_mean": 293.8388778530967,
+      "prev_temp_mean": 293.71032839232083,
+      "heating_rate_k_per_s": 1.2854946077584373
+    },
+    {
+      "step_idx": 6,
+      "angle_deg": 90,
+      "heat_time_s": 0.1,
+      "temp_mean": 293.91666318161725,
+      "prev_temp_mean": 293.8388778530967,
+      "heating_rate_k_per_s": 0.7778532852057651
+    },
+    {
+      "step_idx": 7,
+      "angle_deg": 105,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.00904931857804,
+      "prev_temp_mean": 293.91666318161725,
+      "heating_rate_k_per_s": 0.9238613696078346
+    },
+    {
+      "step_idx": 8,
+      "angle_deg": 120,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.10279835609197,
+      "prev_temp_mean": 294.00904931857804,
+      "heating_rate_k_per_s": 0.9374903751393049
+    },
+    {
+      "step_idx": 9,
+      "angle_deg": 135,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.16642687575177,
+      "prev_temp_mean": 294.10279835609197,
+      "heating_rate_k_per_s": 0.6362851965980099
+    },
+    {
+      "step_idx": 10,
+      "angle_deg": 150,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.2448507600688,
+      "prev_temp_mean": 294.16642687575177,
+      "heating_rate_k_per_s": 0.7842388431703284
+    },
+    {
+      "step_idx": 11,
+      "angle_deg": 165,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.34312090758397,
+      "prev_temp_mean": 294.2448507600688,
+      "heating_rate_k_per_s": 0.9827014751516572
+    },
+    {
+      "step_idx": 12,
+      "angle_deg": 180,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.4485942733382,
+      "prev_temp_mean": 294.34312090758397,
+      "heating_rate_k_per_s": 1.054733657542215
+    },
+    {
+      "step_idx": 13,
+      "angle_deg": 195,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.54639520579764,
+      "prev_temp_mean": 294.4485942733382,
+      "heating_rate_k_per_s": 0.9780093245944954
+    },
+    {
+      "step_idx": 14,
+      "angle_deg": 210,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.6226644984532,
+      "prev_temp_mean": 294.54639520579764,
+      "heating_rate_k_per_s": 0.7626929265558147
+    },
+    {
+      "step_idx": 15,
+      "angle_deg": 225,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.6847856155265,
+      "prev_temp_mean": 294.6226644984532,
+      "heating_rate_k_per_s": 0.6212111707327495
+    },
+    {
+      "step_idx": 16,
+      "angle_deg": 240,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.77548379700573,
+      "prev_temp_mean": 294.6847856155265,
+      "heating_rate_k_per_s": 0.9069818147924025
+    },
+    {
+      "step_idx": 17,
+      "angle_deg": 255,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.8651490968629,
+      "prev_temp_mean": 294.77548379700573,
+      "heating_rate_k_per_s": 0.8966529985718807
+    },
+    {
+      "step_idx": 18,
+      "angle_deg": 270,
+      "heat_time_s": 0.1,
+      "temp_mean": 294.9398442256236,
+      "prev_temp_mean": 294.8651490968629,
+      "heating_rate_k_per_s": 0.746951287606521
+    },
+    {
+      "step_idx": 19,
+      "angle_deg": 285,
+      "heat_time_s": 0.1,
+      "temp_mean": 295.06456118440536,
+      "prev_temp_mean": 294.9398442256236,
+      "heating_rate_k_per_s": 1.2471695878178934
+    },
+    {
+      "step_idx": 20,
+      "angle_deg": 300,
+      "heat_time_s": 0.1,
+      "temp_mean": 295.194043212698,
+      "prev_temp_mean": 295.06456118440536,
+      "heating_rate_k_per_s": 1.294820282926139
+    },
+    {
+      "step_idx": 21,
+      "angle_deg": 315,
+      "heat_time_s": 0.1,
+      "temp_mean": 295.2848266495828,
+      "prev_temp_mean": 295.194043212698,
+      "heating_rate_k_per_s": 0.9078343688480572
+    },
+    {
+      "step_idx": 22,
+      "angle_deg": 330,
+      "heat_time_s": 0.1,
+      "temp_mean": 295.374414916581,
+      "prev_temp_mean": 295.2848266495828,
+      "heating_rate_k_per_s": 0.8958826699819156
+    },
+    {
+      "step_idx": 23,
+      "angle_deg": 345,
+      "heat_time_s": 0.1,
+      "temp_mean": 295.4812812913705,
+      "prev_temp_mean": 295.374414916581,
+      "heating_rate_k_per_s": 1.0686637478954708
+    }
+  ],
+  "created_at": "2026-03-14T20:18:11+08:00"
+}

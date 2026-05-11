@@ -1,0 +1,2 @@
+# Required for V3 recurrent_sac planner mode
+torch>=2.0
